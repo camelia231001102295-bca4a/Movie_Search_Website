@@ -241,3 +241,25 @@ main.container { position: relative; z-index: 1; flex: 1; padding-bottom: 56px; 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+/* Back button */
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: var(--glass);
+  border: 1px solid var(--border);
+  font-weight: 500;
+  transition: 0.25s;
+  animation: rise 0.5s ease both;
+}
+.back-btn:hover {
+  background: var(--sunset);
+  color: #fff;
+  border-color: transparent;
+  transform: translateX(-4px);
+  box-shadow: 0 8px 18px var(--glow);
+}

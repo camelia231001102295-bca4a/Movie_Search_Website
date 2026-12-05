@@ -66,6 +66,11 @@ export default function App() {
     setView("search");
   };
 
+  const goHome = () => {
+    setView("search");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   const toggleFavorite = (m) => {
     setFavorites((favs) =>
       favs.some((f) => f.imdbID === m.imdbID)
@@ -109,6 +114,7 @@ export default function App() {
 
         {showingFavs && (
           <section className="hero compact">
+            <button className="back-btn" onClick={goHome}>← Back to home</button>
             <h1>Your favorites</h1>
             <p className="sub">{favorites.length} saved on this device</p>
           </section>

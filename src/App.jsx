@@ -15,8 +15,8 @@ export default function App() {
   const [recent, setRecent] = useLocalStorage("cs_recent", []);
   const [favorites, setFavorites] = useLocalStorage("cs_favorites", []);
   const [theme, setTheme] = useLocalStorage("cs_theme", "dark");
+  const [view, setView] = useLocalStorage("cs_view", "search"); // "search" | "favorites"
 
-  const [view, setView] = useState("search"); // "search" | "favorites"
   const [page, setPage] = useState(1);
   const [movies, setMovies] = useState([]);
   const [total, setTotal] = useState(0);
